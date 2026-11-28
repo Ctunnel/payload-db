@@ -226,7 +226,7 @@
   "con NJS": {
     "title": "XL AXIS CONFRECE NON JABAR SUMATRA",
     "payload": "PATCH /ssh-ws HTTP/1.1[crlf]Host: [host][crlf]Host: partner.zoom.us[crlf]Upgrade: websocket[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]",
-    "proxy": "support.zoom.us:80",
+    "proxy": "aigateway.corp.zoom.com:80",
     "sni": "",
     "enhanced": "true"
   },
@@ -248,6 +248,13 @@
     "title": "XL AXIS FB SOSMED",
     "payload": "GET / HTTP/1.1[crlf]Host: investor.fb.com[crlf]Connection: Upgrade[crlf]User-Agent: [ua][crlf][crlf]BMOVE / HTTP/1.1[crlf]Host: [host][crlf]Upgrade: websocket[crlf][crlf]",
     "proxy": "investor.fb.com:80",
+    "sni": "",
+    "enhanced": "true"
+  },
+    "con": {
+    "title": "CONFRECE",
+    "payload": "GET /cdn-cgi/trace HTTP/1.1[crlf]Host: aigateway.corp.zoom.com[crlf][crlf]PATCH / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf][crlf]]",
+    "proxy": "aigateway.corp.zoom.com:80",
     "sni": "",
     "enhanced": "true"
   },
