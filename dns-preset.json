@@ -1,12 +1,8 @@
 {
   "updated_at": "2026-11-29",
   "dns_presets": {
-    "DNSGOOG": "8.8.8.8",
-    "DNSOPN": "208.67.222.222",
-    "DNSCST": "slw.rosicenter.net",
-    "DNSCF": "1.1.1.1",
-    "DNSOPT": "112.215.198.248",
-    "DNSOPTV6": "2400:9800:2:2::245",
-    "DNSSVR": "[host]"
+    "DNSNJS": "208.67.222.222",
+    "DNSJS": "112.215.198.248",
+    "DNSJSV1": "2400:9800:2:2::245"
   }
 }
