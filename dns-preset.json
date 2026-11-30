@@ -3,6 +3,8 @@
   "dns_presets": {
     "slowdns": "112.215.198.248",
     "slowdns1": "112.215.198.254",
-    "slowdns2": "[host]"
+    "slowdns2": "2400:9800:2:2::245",
+    "slowdns3": "2400:9800:2:2::246",
+    "slowdns4": "[host]"
   }
 }
