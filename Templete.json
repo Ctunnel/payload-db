@@ -77,10 +77,10 @@
     "enhanced": ""
   },
     "ilpedv2": {
-    "title": "TSEL ILPED SSL",
-    "payload": "",
-    "proxy": "",
-    "sni": "practicesets.classroom.google.com",
+    "title": "TSEL ILPED PH",
+    "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]",
+    "proxy": "ph.quipper.com:443",
+    "sni": "[host]",
     "enhanced": ""
   },
   "gamemax": {
