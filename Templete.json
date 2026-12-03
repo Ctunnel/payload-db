@@ -64,10 +64,10 @@
   },  
     "ilped": {
     "title": "TSEL ILPED",
-    "payload": "GET / HTTP/1.1[crlf]Host: api.quipper.com[crlf][crlf]PATCH / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]",
-    "proxy": "api.quipper.com:80",
+    "payload": "GET / HTTP/1.1[crlf]Host: [host][crlf]Connection: Upgrade[crlf]Upgrade: websocket[crlf]User-Agent: [ua][crlf][crlf]",
+    "proxy": "api.quipper.com:443",
     "sni": "",
-    "enhanced": "true"
+    "enhanced": ""
   },
     "ilpedv1": {
     "title": "TSEL ILPED NEW",
