@@ -4,6 +4,7 @@
     "slowdns": "112.215.198.248",
     "slowdns1": "2400:9800:2:2::245",
     "slowdns2": "112.215.203.246",
-    "slowdns3": "[host]"
+    "slowdns3": "[host]",
+    "slowdns4": "auto://"
   }
 }
